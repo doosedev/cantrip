@@ -2,13 +2,274 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 2ad250b1-9ba2-46ee-a3f0-9369067dfad0)
+	(uuid "2ad250b1-9ba2-46ee-a3f0-9369067dfad0")
 	(paper "A4")
+	(title_block
+		(title "CANTRIP Flight Computer")
+		(date "2026-12-07")
+		(rev "d1")
+		(company "Peregrine Developments")
+		(comment 1 "FOR EXPERIMENTAL APPLICATIONS ONLY. NO ASSURANCES GIVEN FOR USE.")
+		(comment 2 "See `licenses/LICENSE-HARDWARE.txt` for terms of distribution and usage.")
+		(comment 3 "Developed by one very tired man in the musings of his free time.")
+		(comment 4 "Apologies in advance!")
+	)
 	(lib_symbols)
+	(sheet
+		(at 25.4 25.4)
+		(size 25.4 139.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "03f3af41-7b1a-4b9c-a574-1a44e927ee28")
+		(property "Sheetname" "Connectors"
+			(at 25.4 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "conn.kicad_sch"
+			(at 25.4 165.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cantrip"
+				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 25.4)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "249a5654-6815-4a7f-ac99-7cecc6d108ac")
+		(property "Sheetname" "Power"
+			(at 88.9 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 88.9 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cantrip"
+				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 241.3 76.2)
+		(size 25.4 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3f325775-7841-4cb2-9dfc-025006333ced")
+		(property "Sheetname" "Sensors"
+			(at 241.3 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 241.3 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cantrip"
+				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 241.3 25.4)
+		(size 25.4 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "975f8010-dd5d-4caa-a4bc-52e7ceccc36e")
+		(property "Sheetname" "Pyro Circuits"
+			(at 241.3 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pyros.kicad_sch"
+			(at 241.3 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cantrip"
+				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 50.8)
+		(size 38.1 88.9)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "98293189-386b-4dfc-b415-6f4071a01dbe")
+		(property "Sheetname" "Main Compute"
+			(at 152.4 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "main.kicad_sch"
+			(at 152.4 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cantrip"
+				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
 	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "main_template.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAoCpUVADYfYiHwth4UjMf84wQpaKidTTo4L0GldCIdXKgv/6c4LDY89QJYAFEAXAD5vbtD
+				/a87Uf/Hg/eknrFncyHnOxc0WCqnf/7DpJsxaLCS+j3h8Uv3CwBAQCCK/o5TTlpxKvxdDihWvvVz
+				++brMSwopVad1bPG476jAiAgGEMkzsd5OFQIukPdVh+1WNHKv3S/ezstW31aU2l7GftzV7w+981b
+				ew/69FmFPA12fsHH7/fz/mWR3pxX/vmGofbmnLJ69S/fWqeVCMuvxSWvSf0392NV+Q25V+Qsl8yC
+				WU4Y84G6c0TVNNlldC+LReURKhF+TUqpaJhLpuE4sIYWQRGstNL6pPSSCVcsUtmGOThZBoPRUARn
+				3Occe2/Tvp+v56YO/lEEstUpZqrWZ9d1k1oFwOcBgaEmqr0sC1ETFr1qndWiGyWbmDInhroxNxTM
+				Mqk0ppwVsmGWLcsgGFpptaRiglEyifbADw+D3GM3VK8KadFMsmkb+Hib00pLP+x/7wczOKQGn1b5
+				c+HWHd8BgIOg8TyHGBoSEUmSJB2QRITmihvcDGtw7PVxGmpxR8r36YNM3hUWE3eEgQEGGgtR7I4p
+				hWfNWe8KG1LnTUd4NDdImMm/gfi8Cw1D7sJOZIguzI/zqCGwEEjHqMoJWCbUbmTFbIcpj0tNTGy5
+				j88c+h6DFGISC9kTAj8EhDPwlS3SQ1bKwWSMiyGYnBJ6orGCjCsIKBFyNAiaXkpTTJaPU7fzBfdv
+				pi09oBk/T4/qGNMS0x40FKSZyN/GcomsBqCDbd3hQEh3TPGiVcGLQ7zg9zc4fzsQZI5auIXOfOcJ
+				1ObafPrEAWZRm5wOsNXkD2uYUO7058MhYNxNAv2rD0NUnc++g6TMFt0ktCxb1jaE2BO/YWxTt6We
+				qzf/+kCwXIRN5a4N/hjQKg==|
+			)
+			(checksum "1EA774C6D3DB3AF1A40BDF036092735C")
+		)
+	)
 )

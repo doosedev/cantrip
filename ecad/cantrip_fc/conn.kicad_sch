@@ -1,0 +1,16 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f8c77b30-bcd8-4ee5-982a-3dddb8a372e6")
+	(paper "A4")
+	(title_block
+		(date "2026-12-07")
+		(company "Peregrine Developments")
+		(comment 1 "FOR EXPERIMENTAL APPLICATIONS ONLY. NO ASSURANCES GIVEN FOR USE.")
+		(comment 2 "See `licenses/LICENSE-HARDWARE.txt` for terms of distribution and usage.")
+		(comment 3 "Developed by one very tired man in the musings of his free time.")
+		(comment 4 "Apologies in advance!")
+	)
+	(lib_symbols)
+)
