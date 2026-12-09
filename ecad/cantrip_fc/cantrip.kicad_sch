@@ -688,7 +688,7 @@
 		)
 	)
 	(junction
-		(at 66.04 35.56)
+		(at 66.04 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16c19c1e-24c5-461e-a795-3755e6da89d0")
@@ -700,13 +700,13 @@
 		(uuid "4751aa85-1edd-4f8d-a8da-03efb99f5ac8")
 	)
 	(junction
-		(at 72.39 40.64)
+		(at 72.39 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62db7659-596d-437e-a8e5-e76da2b67747")
 	)
 	(junction
-		(at 59.69 33.02)
+		(at 59.69 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7855ffbe-bf0c-4675-b220-5b95eff62b0c")
@@ -733,7 +733,7 @@
 	)
 	(bus
 		(pts
-			(xy 50.8 63.5) (xy 152.4 63.5)
+			(xy 50.8 80.01) (xy 152.4 80.01)
 		)
 		(stroke
 			(width 0)
@@ -761,35 +761,15 @@
 		)
 		(uuid "1e826037-4f05-4c50-bb04-cb0e367f6c59")
 	)
-	(wire
-		(pts
-			(xy 59.69 25.4) (xy 59.69 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f1849f2-a632-41f8-989c-930e002f7fcf")
-	)
 	(bus
 		(pts
-			(xy 50.8 68.58) (xy 152.4 68.58)
+			(xy 50.8 85.09) (xy 152.4 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2667bee0-12ac-4aa0-a705-7a97b3cb9b1e")
-	)
-	(wire
-		(pts
-			(xy 66.04 25.4) (xy 66.04 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cbeda01-df68-43d6-94aa-38c1b2e0f222")
 	)
 	(wire
 		(pts
@@ -803,7 +783,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 35.56) (xy 76.2 35.56)
+			(xy 66.04 38.1) (xy 76.2 38.1)
 		)
 		(stroke
 			(width 0)
@@ -823,7 +803,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 33.02) (xy 76.2 33.02)
+			(xy 59.69 35.56) (xy 76.2 35.56)
 		)
 		(stroke
 			(width 0)
@@ -853,13 +833,23 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 40.64) (xy 76.2 40.64)
+			(xy 72.39 43.18) (xy 76.2 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6159d25c-9621-41ba-8c7d-26162c288f1f")
+	)
+	(bus
+		(pts
+			(xy 50.8 74.93) (xy 152.4 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66318c9f-cb89-41e5-9b34-88cacb70bbdc")
 	)
 	(wire
 		(pts
@@ -893,7 +883,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 33.02) (xy 59.69 33.02)
+			(xy 50.8 35.56) (xy 59.69 35.56)
 		)
 		(stroke
 			(width 0)
@@ -933,7 +923,7 @@
 	)
 	(bus
 		(pts
-			(xy 50.8 66.04) (xy 152.4 66.04)
+			(xy 50.8 82.55) (xy 152.4 82.55)
 		)
 		(stroke
 			(width 0)
@@ -953,7 +943,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 35.56) (xy 66.04 35.56)
+			(xy 50.8 38.1) (xy 66.04 38.1)
 		)
 		(stroke
 			(width 0)
@@ -980,6 +970,16 @@
 			(type default)
 		)
 		(uuid "a3100331-2ad7-44aa-9901-bb55b2d9e5bf")
+	)
+	(wire
+		(pts
+			(xy 50.8 30.48) (xy 76.2 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8742ca4-b5ed-4f3a-8de8-cb9bb0f76332")
 	)
 	(bus
 		(pts
@@ -1033,6 +1033,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 25.4) (xy 66.04 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b33620c0-6649-486f-ae78-ccadb27c5a16")
+	)
+	(wire
+		(pts
 			(xy 238.76 114.3) (xy 238.76 116.84)
 		)
 		(stroke
@@ -1073,7 +1083,7 @@
 	)
 	(bus
 		(pts
-			(xy 50.8 73.66) (xy 152.4 73.66)
+			(xy 50.8 90.17) (xy 152.4 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1103,7 +1113,7 @@
 	)
 	(bus
 		(pts
-			(xy 50.8 45.72) (xy 76.2 45.72)
+			(xy 50.8 48.26) (xy 76.2 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1143,7 +1153,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 40.64) (xy 72.39 40.64)
+			(xy 50.8 43.18) (xy 72.39 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1153,7 +1163,17 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 25.4) (xy 72.39 40.64)
+			(xy 59.69 25.4) (xy 59.69 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0100e1f-15a8-4244-92f9-07b4a4d1ea43")
+	)
+	(wire
+		(pts
+			(xy 72.39 25.4) (xy 72.39 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2156,7 +2176,7 @@
 			)
 		)
 		(pin "+3.3V" input
-			(at 50.8 40.64 0)
+			(at 50.8 43.18 0)
 			(uuid "cc451d9b-b98d-4fa8-a361-1a6c0a04b64c")
 			(effects
 				(font
@@ -2166,7 +2186,7 @@
 			)
 		)
 		(pin "+5V_1" input
-			(at 50.8 33.02 0)
+			(at 50.8 35.56 0)
 			(uuid "0d5b0d4c-44ac-4373-8dad-483790f58c4e")
 			(effects
 				(font
@@ -2176,7 +2196,7 @@
 			)
 		)
 		(pin "+5V_2" input
-			(at 50.8 35.56 0)
+			(at 50.8 38.1 0)
 			(uuid "bd750474-9ed4-4776-bf56-2814967087f3")
 			(effects
 				(font
@@ -2185,8 +2205,8 @@
 				(justify right)
 			)
 		)
-		(pin "ARM{P N}" bidirectional
-			(at 50.8 45.72 0)
+		(pin "ARM{DIFF}" bidirectional
+			(at 50.8 48.26 0)
 			(uuid "27bedc2e-e9ea-4150-a20e-319cd2ffac7a")
 			(effects
 				(font
@@ -2196,7 +2216,7 @@
 			)
 		)
 		(pin "CAMERA{UART}" bidirectional
-			(at 50.8 66.04 0)
+			(at 50.8 82.55 0)
 			(uuid "9e818b54-dbb6-4a29-8338-4508959be3a5")
 			(effects
 				(font
@@ -2206,7 +2226,7 @@
 			)
 		)
 		(pin "GNSS{UART}" bidirectional
-			(at 50.8 63.5 0)
+			(at 50.8 80.01 0)
 			(uuid "f2ccc3ed-85eb-45fa-b2cc-26e49dbb8533")
 			(effects
 				(font
@@ -2215,7 +2235,7 @@
 				(justify right)
 			)
 		)
-		(pin "PYRO_1{P N}" bidirectional
+		(pin "PYRO_1{DIFF}" bidirectional
 			(at 50.8 144.78 0)
 			(uuid "50498c9b-c499-4144-88c1-7fc6a294f1d4")
 			(effects
@@ -2225,7 +2245,7 @@
 				(justify right)
 			)
 		)
-		(pin "PYRO_2{P N}" bidirectional
+		(pin "PYRO_2{DIFF}" bidirectional
 			(at 50.8 142.24 0)
 			(uuid "8c9e668c-8e54-4b9c-90ad-fab6a9e89f57")
 			(effects
@@ -2235,7 +2255,7 @@
 				(justify right)
 			)
 		)
-		(pin "PYRO_3{P N}" bidirectional
+		(pin "PYRO_3{DIFF}" bidirectional
 			(at 50.8 139.7 0)
 			(uuid "c81046e2-8de7-496c-9558-2e59420566f1")
 			(effects
@@ -2245,7 +2265,7 @@
 				(justify right)
 			)
 		)
-		(pin "PYRO_4{P N}" bidirectional
+		(pin "PYRO_4{DIFF}" bidirectional
 			(at 50.8 137.16 0)
 			(uuid "d32e04c6-67b3-4a31-bd07-3333c47f074b")
 			(effects
@@ -2256,7 +2276,7 @@
 			)
 		)
 		(pin "RADIO{UART}" bidirectional
-			(at 50.8 68.58 0)
+			(at 50.8 85.09 0)
 			(uuid "dff5ab3f-c6ef-45a2-b6d9-4239cb0a7cd5")
 			(effects
 				(font
@@ -2266,7 +2286,7 @@
 			)
 		)
 		(pin "SERVO_PWM[1..8]" input
-			(at 50.8 73.66 0)
+			(at 50.8 90.17 0)
 			(uuid "29bbf996-99bb-4d0c-8ee5-b0611e7abe91")
 			(effects
 				(font
@@ -2288,6 +2308,26 @@
 		(pin "GND" output
 			(at 50.8 149.86 0)
 			(uuid "dde2d075-83e8-4590-953d-57190d36ee9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+VBUS" output
+			(at 50.8 30.48 0)
+			(uuid "2ffdf5e3-52b9-43bb-95b9-59678f6bf13e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB{USB}" bidirectional
+			(at 50.8 74.93 0)
+			(uuid "73abdb13-9bda-469f-ab0d-1e58b568a9c1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2351,8 +2391,8 @@
 				(justify left)
 			)
 		)
-		(pin "ARM{P N}" bidirectional
-			(at 76.2 45.72 180)
+		(pin "ARM{DIFF}" bidirectional
+			(at 76.2 48.26 180)
 			(uuid "0b09dcfb-4b62-4abf-955f-2770e658f427")
 			(effects
 				(font
@@ -2372,7 +2412,7 @@
 			)
 		)
 		(pin "+3.3V" output
-			(at 76.2 40.64 180)
+			(at 76.2 43.18 180)
 			(uuid "dd4266a1-4c6a-4fb4-b948-aacd42244f0a")
 			(effects
 				(font
@@ -2382,7 +2422,7 @@
 			)
 		)
 		(pin "+5V_1" output
-			(at 76.2 33.02 180)
+			(at 76.2 35.56 180)
 			(uuid "e333d7c3-dcba-401a-a73e-2b718fa80640")
 			(effects
 				(font
@@ -2392,7 +2432,7 @@
 			)
 		)
 		(pin "+5V_2" output
-			(at 76.2 35.56 180)
+			(at 76.2 38.1 180)
 			(uuid "86d32d35-a3b2-4cbf-8dfb-3005225b1590")
 			(effects
 				(font
@@ -2409,6 +2449,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "+VBUS" input
+			(at 76.2 30.48 180)
+			(uuid "f45672ec-234f-4919-9190-5e0f358115d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -2553,7 +2603,7 @@
 				(justify left top)
 			)
 		)
-		(pin "PYRO_1{P N}" bidirectional
+		(pin "PYRO_1{DIFF}" bidirectional
 			(at 241.3 137.16 180)
 			(uuid "59e96f54-f1c5-4493-a53d-dd90554b8994")
 			(effects
@@ -2563,7 +2613,7 @@
 				(justify left)
 			)
 		)
-		(pin "PYRO_2{P N}" bidirectional
+		(pin "PYRO_2{DIFF}" bidirectional
 			(at 241.3 139.7 180)
 			(uuid "e2005671-b307-4080-880d-0a846a2e40d9")
 			(effects
@@ -2573,7 +2623,7 @@
 				(justify left)
 			)
 		)
-		(pin "PYRO_3{P N}" bidirectional
+		(pin "PYRO_3{DIFF}" bidirectional
 			(at 241.3 142.24 180)
 			(uuid "152bd948-8e3e-4bbd-a575-643988d52c37")
 			(effects
@@ -2583,7 +2633,7 @@
 				(justify left)
 			)
 		)
-		(pin "PYRO_4{P N}" bidirectional
+		(pin "PYRO_4{DIFF}" bidirectional
 			(at 241.3 144.78 180)
 			(uuid "e3c05891-b8fe-463e-b782-02ddf707e6f2")
 			(effects
@@ -2680,7 +2730,7 @@
 			)
 		)
 		(pin "SERVO_PWM[1..8]" output
-			(at 152.4 73.66 180)
+			(at 152.4 90.17 180)
 			(uuid "81e9d1e1-0bb0-4d4f-acb2-ff6d6cb0c484")
 			(effects
 				(font
@@ -2690,7 +2740,7 @@
 			)
 		)
 		(pin "CAMERA{UART}" bidirectional
-			(at 152.4 66.04 180)
+			(at 152.4 82.55 180)
 			(uuid "d67273d8-bf22-4c95-a7c7-bbf6c4d22403")
 			(effects
 				(font
@@ -2700,7 +2750,7 @@
 			)
 		)
 		(pin "GNSS{UART}" bidirectional
-			(at 152.4 63.5 180)
+			(at 152.4 80.01 180)
 			(uuid "720e344d-cdcb-4289-9518-a88e6b502ea0")
 			(effects
 				(font
@@ -2710,7 +2760,7 @@
 			)
 		)
 		(pin "RADIO{UART}" bidirectional
-			(at 152.4 68.58 180)
+			(at 152.4 85.09 180)
 			(uuid "02aec1b3-7e87-47fa-a7a1-3fb0c2fd93b2")
 			(effects
 				(font
@@ -2797,6 +2847,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "USB{USB}" bidirectional
+			(at 152.4 74.93 180)
+			(uuid "07f3f950-9f8a-4b90-849b-55068407f662")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

@@ -402,6 +402,10 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "DIFF": [
+        "P",
+        "N"
+      ],
       "I2C": [
         "SDA",
         "SCL"
@@ -414,6 +418,10 @@
       "UART": [
         "RX",
         "TX"
+      ],
+      "USB": [
+        "DP",
+        "DM"
       ]
     },
     "connection_grid_size": 50.0,
@@ -456,7 +464,7 @@
         "uuid": "2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
       }
     ],
-    "used_designators": "#PWR1-12,J1-15,U1-2",
+    "used_designators": "#PWR1-12,J1-17,P1-2,R1-2,U1-2",
     "variants": []
   },
   "sheets": [

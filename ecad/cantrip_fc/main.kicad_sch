@@ -2439,6 +2439,17 @@
 		)
 		(uuid "57bc7f59-ffa1-4af7-a0ff-40322dbd404d")
 	)
+	(hierarchical_label "USB{USB}"
+		(shape bidirectional)
+		(at 50.8 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c424b17-2cd8-4bc7-b7de-18b112769554")
+	)
 	(hierarchical_label "PYRO_FIRE[1..4]"
 		(shape output)
 		(at 50.8 157.48 180)

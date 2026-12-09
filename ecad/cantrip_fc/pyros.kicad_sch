@@ -13,7 +13,7 @@
 		(comment 4 "Apologies in advance!")
 	)
 	(lib_symbols)
-	(hierarchical_label "PYRO_3{P N}"
+	(hierarchical_label "PYRO_3{DIFF}"
 		(shape bidirectional)
 		(at 76.2 105.41 180)
 		(effects
@@ -24,7 +24,7 @@
 		)
 		(uuid "12a0caa6-5fa9-47c3-b1c0-c6dc437b426b")
 	)
-	(hierarchical_label "PYRO_4{P N}"
+	(hierarchical_label "PYRO_4{DIFF}"
 		(shape bidirectional)
 		(at 76.2 111.76 180)
 		(effects
@@ -68,7 +68,7 @@
 		)
 		(uuid "c1eae1fe-d7f4-4d3e-aec5-7d832d6a9a81")
 	)
-	(hierarchical_label "PYRO_2{P N}"
+	(hierarchical_label "PYRO_2{DIFF}"
 		(shape bidirectional)
 		(at 76.2 99.06 180)
 		(effects
@@ -79,7 +79,7 @@
 		)
 		(uuid "da358056-7c28-41b1-91ec-7a97bf250ea9")
 	)
-	(hierarchical_label "PYRO_1{P N}"
+	(hierarchical_label "PYRO_1{DIFF}"
 		(shape bidirectional)
 		(at 76.2 92.71 180)
 		(effects
