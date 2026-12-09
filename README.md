@@ -12,7 +12,7 @@ To some, a model rocket that flies without fins could conceivably be magic. It c
 ## Project Status
 Cantrip is currently in the architectural design stage, with work being done to finalize the high-level system targets, which will be followed by refinement of specific hardware/software requirements before design begins.
 
-## Folder Structure
+## Folder Index
 | Path | Description |
 | --- | --- |
 | `ecad/` | Electronic design work |
