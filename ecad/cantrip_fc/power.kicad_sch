@@ -13,4 +13,81 @@
 		(comment 4 "Apologies in advance!")
 	)
 	(lib_symbols)
+	(hierarchical_label "+BATT"
+		(shape input)
+		(at 38.1 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "112f3ebf-3d79-49eb-b99c-946e5aba7b13")
+	)
+	(hierarchical_label "+3.3V"
+		(shape output)
+		(at 38.1 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "58a95dc6-15c4-4e9e-9fb0-4084659d5cb1")
+	)
+	(hierarchical_label "+5V_2"
+		(shape output)
+		(at 38.1 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5b38b201-01df-41ed-9fc1-24cd3e7d9af1")
+	)
+	(hierarchical_label "ARM{P N}"
+		(shape bidirectional)
+		(at 38.1 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a96df987-875c-431f-ac01-779bbb459eab")
+	)
+	(hierarchical_label "PWR_SENSE{I2C}"
+		(shape bidirectional)
+		(at 38.1 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e317d97f-cc05-4cb0-9c45-3be3c6961605")
+	)
+	(hierarchical_label "+5V_1"
+		(shape output)
+		(at 38.1 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eb39131e-8d41-4431-a2f8-d902c9e6eb79")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 38.1 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f191c584-a6b1-4fd5-9d46-1429df562d74")
+	)
 )

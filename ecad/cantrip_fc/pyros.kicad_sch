@@ -13,4 +13,92 @@
 		(comment 4 "Apologies in advance!")
 	)
 	(lib_symbols)
+	(hierarchical_label "PYRO_3{P N}"
+		(shape bidirectional)
+		(at 76.2 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "12a0caa6-5fa9-47c3-b1c0-c6dc437b426b")
+	)
+	(hierarchical_label "PYRO_4{P N}"
+		(shape bidirectional)
+		(at 76.2 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8fb58008-df51-4c3c-93cb-461ad2deeb07")
+	)
+	(hierarchical_label "PYRO_CONTINUITY[1..4]"
+		(shape output)
+		(at 76.2 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a11490c3-5517-49c2-8d16-5353f3e77f76")
+	)
+	(hierarchical_label "PYRO_FIRE[1..4]"
+		(shape input)
+		(at 76.2 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bd59a7a8-18d3-4baf-a41b-2f6213f5a9a0")
+	)
+	(hierarchical_label "+PYRO"
+		(shape input)
+		(at 76.2 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c1eae1fe-d7f4-4d3e-aec5-7d832d6a9a81")
+	)
+	(hierarchical_label "PYRO_2{P N}"
+		(shape bidirectional)
+		(at 76.2 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "da358056-7c28-41b1-91ec-7a97bf250ea9")
+	)
+	(hierarchical_label "PYRO_1{P N}"
+		(shape bidirectional)
+		(at 76.2 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f40536fa-9bbd-47e2-ad0f-01b81116a01d")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 76.2 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb6e441e-8710-4813-93ce-76606ae3b77c")
+	)
 )

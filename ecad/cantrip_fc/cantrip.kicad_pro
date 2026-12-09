@@ -401,7 +401,21 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "I2C": [
+        "SDA",
+        "SCL"
+      ],
+      "SPI": [
+        "MOSI",
+        "MISO",
+        "SCK"
+      ],
+      "UART": [
+        "RX",
+        "TX"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -409,7 +423,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 3,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -442,7 +456,7 @@
         "uuid": "2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
       }
     ],
-    "used_designators": "#PWR1,J1-15,U1-2",
+    "used_designators": "#PWR1-12,J1-15,U1-2",
     "variants": []
   },
   "sheets": [

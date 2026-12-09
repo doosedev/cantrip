@@ -13,4 +13,59 @@
 		(comment 4 "Apologies in advance!")
 	)
 	(lib_symbols)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 50.8 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7069fe0f-59ae-482d-b044-daaf39309d55")
+	)
+	(hierarchical_label "IMU_~{CS}"
+		(shape input)
+		(at 50.8 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74551804-797a-4585-a01f-6f13a86bec4e")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 50.8 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b4648a07-3564-4817-9667-054e2337c7ef")
+	)
+	(hierarchical_label "BARO_~{CS}"
+		(shape input)
+		(at 50.8 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cf6ec4a7-01bc-4776-a790-d47f149aab9c")
+	)
+	(hierarchical_label "STATE_SENSE{SPI}"
+		(shape bidirectional)
+		(at 50.8 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ea7d8f21-1178-4736-9fef-056fe04ae834")
+	)
 )

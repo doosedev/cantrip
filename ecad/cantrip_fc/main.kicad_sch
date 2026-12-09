@@ -2362,6 +2362,138 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "IMU_~{CS}"
+		(shape output)
+		(at 50.8 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1fa306cc-5789-4bae-a74b-6a8b3f468e90")
+	)
+	(hierarchical_label "RADIO{UART}"
+		(shape bidirectional)
+		(at 50.8 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "34033d2d-4111-4986-a1d7-a0613a33f20d")
+	)
+	(hierarchical_label "PYRO_CONTINUITY[1..4]"
+		(shape input)
+		(at 50.8 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d7ecd58-b556-4fd4-9785-5edfca21d20d")
+	)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 50.8 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "439744ee-c2f7-4706-815c-10646a5b6624")
+	)
+	(hierarchical_label "GNSS{UART}"
+		(shape bidirectional)
+		(at 50.8 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4c0d4752-e550-4bb4-9e09-9609c74c82f5")
+	)
+	(hierarchical_label "CAMERA{UART}"
+		(shape bidirectional)
+		(at 50.8 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5388a60f-169d-4a93-b804-a299eb980583")
+	)
+	(hierarchical_label "SERVO_PWM[1..8]"
+		(shape output)
+		(at 50.8 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "57bc7f59-ffa1-4af7-a0ff-40322dbd404d")
+	)
+	(hierarchical_label "PYRO_FIRE[1..4]"
+		(shape output)
+		(at 50.8 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be459419-2876-4d69-ad2c-7b61a0a113ac")
+	)
+	(hierarchical_label "BARO_~{CS}"
+		(shape output)
+		(at 50.8 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8bbe2d6-4617-4306-a5a1-418006579f55")
+	)
+	(hierarchical_label "PWR_SENSE{I2C}"
+		(shape bidirectional)
+		(at 50.8 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ceb181e2-adcd-463f-b35e-0412a022345b")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 50.8 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ea934424-d38c-4905-934e-54290c633f64")
+	)
+	(hierarchical_label "STATE_SENSE{SPI}"
+		(shape bidirectional)
+		(at 50.8 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fe79aa7f-6176-41d9-b60a-858831188197")
+	)
 	(symbol
 		(lib_id "MCU_ST_STM32F4:STM32F412VGHx")
 		(at 139.7 101.6 0)
