@@ -464,7 +464,7 @@
         "uuid": "2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
       }
     ],
-    "used_designators": "#PWR1-12,J1-17,P1-2,R1-2,U1-2",
+    "used_designators": "#PWR1-13,C1,J1-17,P1-2,R1-3,U1-2",
     "variants": []
   },
   "sheets": [
@@ -495,6 +495,10 @@
     [
       "975f8010-dd5d-4caa-a4bc-52e7ceccc36e",
       "Pyro Circuits"
+    ],
+    [
+      "de7558fa-b9e0-4a41-9362-27d434d5d9aa",
+      "Power Monitor"
     ]
   ],
   "text_variables": {},
