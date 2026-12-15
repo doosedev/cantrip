@@ -1,0 +1,26 @@
+name: cantrip_fc CI
+
+on:
+  push:
+    paths:
+      - "ecad/cantrip_fc/**"
+      - ".github/workflows/cantrip-fc-ci.yml"
+  pull_request:
+    paths:
+      - "ecad/cantrip_fc/**"
+      - ".github/workflows/cantrip-fc-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-readme:
+    name: Check cantrip_fc README file structure table
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify all non-ignored files are listed in README.md
+        run: python3 ecad/cantrip_fc/scripts/ci/check_readme.py

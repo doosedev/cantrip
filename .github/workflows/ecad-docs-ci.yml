@@ -1,0 +1,26 @@
+name: ecad docs CI
+
+on:
+  push:
+    paths:
+      - "ecad/docs/**"
+      - ".github/workflows/ecad-docs-ci.yml"
+  pull_request:
+    paths:
+      - "ecad/docs/**"
+      - ".github/workflows/ecad-docs-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-file-types:
+    name: Check all docs files are docs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify files in ecad/docs are .md or .pdf
+        run: python3 ecad/docs/scripts/ci/check_file_types.py
