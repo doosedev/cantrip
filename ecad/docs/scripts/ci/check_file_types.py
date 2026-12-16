@@ -1,55 +1,38 @@
 #!/usr/bin/env python3
-"""Check that every file in ecad/docs (excluding scripts/ci) is a .md or .pdf file."""
+"""Check that every file in ecad/docs (excluding scripts/ci) is a .md or .pdf file.
+
+Housekeeping files (.gitignore, .gitkeep) are allowed at any depth.
+"""
 
 from __future__ import annotations
 
-import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts" / "ci"))
+import ci_common  # noqa: E402
 
 ALLOWED_EXTENSIONS = {".md", ".pdf"}
 EXCLUDED_PREFIXES = ("scripts/ci/",)
 
 
-def get_docs_files(root: Path) -> list[str]:
-    proc = subprocess.run(
-        [
-            "git",
-            "-C",
-            str(root),
-            "ls-files",
-            "-z",
-            "--cached",
-            "--others",
-            "--exclude-standard",
-            "--",
-            ".",
-        ],
-        capture_output=True,
-        check=False,
-    )
-    if proc.returncode != 0:
-        stderr = proc.stderr.decode("utf-8", errors="replace").strip()
-        raise RuntimeError(f"git ls-files failed ({proc.returncode}): {stderr}")
-
-    raw = proc.stdout.decode("utf-8", errors="replace")
-    return sorted(p for p in raw.split("\0") if p and (root / p).is_file())
-
-
 def is_excluded(rel_path: str) -> bool:
-    return any(rel_path.startswith(prefix) for prefix in EXCLUDED_PREFIXES)
+    return ci_common.is_housekeeping(rel_path) or ci_common.has_prefix(
+        rel_path, EXCLUDED_PREFIXES
+    )
 
 
-def main() -> int:
-    docs_dir = Path(__file__).resolve().parents[2]
-    files = get_docs_files(docs_dir)
-
-    invalid = [
-        rel_path
-        for rel_path in files
-        if not is_excluded(rel_path)
-        and Path(rel_path).suffix.lower() not in ALLOWED_EXTENSIONS
+def find_invalid(files: list[str]) -> list[str]:
+    return [
+        f
+        for f in files
+        if not is_excluded(f) and Path(f).suffix.lower() not in ALLOWED_EXTENSIONS
     ]
+
+
+def check(docs_dir: Path) -> int:
+    files = ci_common.list_files(docs_dir)
+    invalid = find_invalid(files)
 
     if invalid:
         allowed = ", ".join(sorted(ALLOWED_EXTENSIONS))
@@ -62,9 +45,13 @@ def main() -> int:
             print(f"  - {rel_path}", file=sys.stderr)
         return 1
 
-    checked_count = sum(1 for f in files if not is_excluded(f))
-    print(f"OK: All {checked_count} files in ecad/docs are .md or .pdf.")
+    checked = sum(1 for f in files if not is_excluded(f))
+    print(f"OK: All {checked} files in ecad/docs are .md or .pdf.")
     return 0
+
+
+def main() -> int:
+    return ci_common.run(lambda: check(Path(__file__).resolve().parents[2]))
 
 
 if __name__ == "__main__":
