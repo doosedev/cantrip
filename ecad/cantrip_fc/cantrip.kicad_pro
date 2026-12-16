@@ -464,7 +464,7 @@
         "uuid": "2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-13,C1-2,D1-3,J1-17,P1-2,R1-4,U1-3",
+    "used_designators": "#FLG1-3,#PWR1-14,C1-2,D1-3,J1-17,P1-2,R1-4,U1-3",
     "variants": []
   },
   "sheets": [
@@ -503,6 +503,10 @@
     [
       "d8de70e3-51d7-47f3-b23c-827e9460b11d",
       "Power OR"
+    ],
+    [
+      "82640db2-198e-49cd-866d-b4e26b14dd85",
+      "Flash Memory"
     ]
   ],
   "text_variables": {},

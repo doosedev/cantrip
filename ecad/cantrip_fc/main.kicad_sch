@@ -2362,6 +2362,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "SD_MOSI"
+		(shape output)
+		(at 50.8 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0afb4f4f-8376-4d45-95a0-d581a912cf9e")
+	)
 	(hierarchical_label "RADIO_RX"
 		(shape input)
 		(at 50.8 181.61 180)
@@ -2450,9 +2461,20 @@
 		)
 		(uuid "3d184536-305b-4e96-8f19-2d68d63fc650")
 	)
+	(hierarchical_label "QSPI_D2"
+		(shape bidirectional)
+		(at 50.8 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3dbb2d39-a695-4ee6-924d-671dd3c223e3")
+	)
 	(hierarchical_label "3.3V"
 		(shape input)
-		(at 50.8 121.92 180)
+		(at 50.8 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2460,6 +2482,17 @@
 			(justify right)
 		)
 		(uuid "439744ee-c2f7-4706-815c-10646a5b6624")
+	)
+	(hierarchical_label "QSPI_D0"
+		(shape bidirectional)
+		(at 50.8 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4ab402dc-15cb-4367-910e-beedb0cfc168")
 	)
 	(hierarchical_label "PYRO1_FIRE"
 		(shape output)
@@ -2471,6 +2504,17 @@
 			(justify left)
 		)
 		(uuid "4dc1cc11-ae0b-403a-95f2-a41b5e594cdd")
+	)
+	(hierarchical_label "SD_~{CS}"
+		(shape output)
+		(at 50.8 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "548fa0e9-f901-47f8-b807-d85c1bbaee69")
 	)
 	(hierarchical_label "MAG_~{CS}"
 		(shape output)
@@ -2505,6 +2549,28 @@
 		)
 		(uuid "5d5bf088-07a0-42a9-b274-a090a7eaee50")
 	)
+	(hierarchical_label "QSPI_D3"
+		(shape bidirectional)
+		(at 50.8 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6061a566-acfd-4764-bb19-9c2cd44e657c")
+	)
+	(hierarchical_label "QSPI_~{CS}"
+		(shape output)
+		(at 50.8 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a557f9c-da03-4be7-b338-5a6fc2cda378")
+	)
 	(hierarchical_label "SERVO_PWM3"
 		(shape output)
 		(at 254 138.43 0)
@@ -2537,6 +2603,28 @@
 			(justify left)
 		)
 		(uuid "77e1acfb-0a14-487f-ad5e-6952447c83db")
+	)
+	(hierarchical_label "QSPI_D1"
+		(shape bidirectional)
+		(at 50.8 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7dad099a-6981-402a-ae00-8b045f07fbfa")
+	)
+	(hierarchical_label "SD_~{DET}"
+		(shape input)
+		(at 50.8 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7fe3b14b-66e6-49c1-a351-2ac9b7ee6d7e")
 	)
 	(hierarchical_label "PYRO2_FIRE"
 		(shape output)
@@ -2606,7 +2694,7 @@
 	)
 	(hierarchical_label "PWR_SDA"
 		(shape bidirectional)
-		(at 50.8 134.62 180)
+		(at 50.8 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2617,7 +2705,7 @@
 	)
 	(hierarchical_label "PWR_SCL"
 		(shape input)
-		(at 50.8 132.08 180)
+		(at 50.8 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2681,6 +2769,28 @@
 		)
 		(uuid "d6947155-b7df-4018-ae5a-006c44ce5b1b")
 	)
+	(hierarchical_label "SD_MISO"
+		(shape input)
+		(at 50.8 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2338a8d-205c-4a52-b9e1-568fe7d409cf")
+	)
+	(hierarchical_label "QSPI_CLK"
+		(shape output)
+		(at 50.8 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2b6997f-ab5f-4e76-a316-416968a4814f")
+	)
 	(hierarchical_label "USB_DP"
 		(shape bidirectional)
 		(at 50.8 165.1 180)
@@ -2694,7 +2804,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 50.8 124.46 180)
+		(at 50.8 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2702,6 +2812,17 @@
 			(justify right)
 		)
 		(uuid "ea934424-d38c-4905-934e-54290c633f64")
+	)
+	(hierarchical_label "SD_SCK"
+		(shape output)
+		(at 50.8 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ebfd66f4-8857-4553-b111-447dc41a0297")
 	)
 	(hierarchical_label "SERVO_PWM8"
 		(shape output)

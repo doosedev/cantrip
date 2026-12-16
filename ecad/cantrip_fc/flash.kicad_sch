@@ -1,0 +1,96 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b277673e-c12b-42d9-80b2-9440fc63f06e")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "3.3V"
+		(shape input)
+		(at 50.8 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0cb21ddd-292d-417b-aabd-52b43f5160a4")
+	)
+	(hierarchical_label "QSPI_CLK"
+		(shape input)
+		(at 50.8 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "30be9e4d-a772-4734-8801-bd5bc23309a7")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 50.8 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4cdf4052-2f83-4744-8bd4-ee86063f9026")
+	)
+	(hierarchical_label "QSPI_D0"
+		(shape bidirectional)
+		(at 50.8 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77c6c29e-f42c-4c3d-9207-0056dd2a3018")
+	)
+	(hierarchical_label "QSPI_D2"
+		(shape bidirectional)
+		(at 50.8 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "94f24405-c412-4fe3-8c96-a3bbb45c288a")
+	)
+	(hierarchical_label "QSPI_D3"
+		(shape bidirectional)
+		(at 50.8 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9cad1248-4b95-49b1-bca7-cb297616ed56")
+	)
+	(hierarchical_label "QSPI_~{CS}"
+		(shape input)
+		(at 50.8 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb28a2ea-7479-48d9-8734-ee501ce607b0")
+	)
+	(hierarchical_label "QSPI_D1"
+		(shape bidirectional)
+		(at 50.8 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e0ee24ac-9597-46ff-a2b4-71759f80d999")
+	)
+)
