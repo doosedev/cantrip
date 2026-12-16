@@ -243,7 +243,7 @@
 		)
 		(uuid "6feb7e7a-7055-4106-a600-42a2b576ace3")
 	)
-	(label "3.3V"
+	(label "+3.3V"
 		(at 241.3 25.4 0)
 		(effects
 			(font
