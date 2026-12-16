@@ -980,10 +980,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "da8f6926-e8c1-4915-b654-41c845634acf")
+			(uuid "cc7e9f50-c2f6-4576-8e0e-56e8a6d84691")
 		)
 		(pin "1"
-			(uuid "6c0b2d97-c5d5-440c-b972-3f1705fd20fa")
+			(uuid "33a6a860-c9c2-43f4-a3b6-db3e1e000b8e")
 		)
 		(instances
 			(project "cantrip"
@@ -1062,28 +1062,28 @@
 			)
 		)
 		(pin "8"
-			(uuid "0803a931-5294-4493-9601-bac55478998c")
+			(uuid "f6f8f856-cef2-4e0e-b7d8-02c078cc5e41")
 		)
 		(pin "3"
-			(uuid "c91fa4be-7fb9-4a87-b183-20b9c4a24dd7")
+			(uuid "0ac03c82-e794-43f5-942b-580d53f76585")
 		)
 		(pin "7"
-			(uuid "5e4811ae-003a-46ed-8f0d-77e6b39433ea")
+			(uuid "c503f0fb-5a46-4658-bf37-d1764f066b62")
 		)
 		(pin "1"
-			(uuid "5cecf42d-ede9-4860-8705-6b43db70dc17")
+			(uuid "d3522a78-d1c2-41a9-9562-5f8b53c41ced")
 		)
 		(pin "4"
-			(uuid "77eccfec-880c-4f6a-8883-f2f2d8320716")
+			(uuid "264319a0-13ef-4f31-a86c-d7b502d1d9fd")
 		)
 		(pin "6"
-			(uuid "d6fbf992-824b-411b-be2f-dc69361d498f")
+			(uuid "6e0cf3c4-5e11-424d-a6a7-583fd1979a21")
 		)
 		(pin "5"
-			(uuid "26fde24d-d8d7-41ab-b27e-ef20c28bcac0")
+			(uuid "88a38530-517f-453d-9377-c52b4eee81c3")
 		)
 		(pin "2"
-			(uuid "3698483b-b506-490f-b465-cd8f516cf714")
+			(uuid "a300f4e1-c69a-4ae7-a0f3-46816dda6d31")
 		)
 		(instances
 			(project "cantrip"
@@ -1162,10 +1162,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "dfc7aada-3522-4720-918a-46efd1f0cb3c")
+			(uuid "04deb16f-2d98-4975-9199-dc4a96824395")
 		)
 		(pin "1"
-			(uuid "2ad922f0-0d31-4546-8016-a717434a7d0e")
+			(uuid "d2af7d3c-ad5c-4d32-a621-03f2f4a909ba")
 		)
 		(instances
 			(project "cantrip"

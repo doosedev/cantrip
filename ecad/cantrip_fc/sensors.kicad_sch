@@ -13,6 +13,39 @@
 		(comment 4 "Apologies in advance!")
 	)
 	(lib_symbols)
+	(hierarchical_label "BARO_~{CS}"
+		(shape input)
+		(at 50.8 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1f67446d-1c0a-4f67-aa9a-b38f1e2d9da1")
+	)
+	(hierarchical_label "IMU_~{CS}"
+		(shape input)
+		(at 50.8 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1fe1f021-85e5-4813-bf1b-69e9029f85aa")
+	)
+	(hierarchical_label "SENS_SCK"
+		(shape input)
+		(at 50.8 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e2b4005-2cc3-4fc2-979d-c7c7aec0a45e")
+	)
 	(hierarchical_label "3.3V"
 		(shape input)
 		(at 50.8 50.8 180)
@@ -24,16 +57,27 @@
 		)
 		(uuid "7069fe0f-59ae-482d-b044-daaf39309d55")
 	)
-	(hierarchical_label "IMU_~{CS}"
+	(hierarchical_label "MAG_~{CS}"
 		(shape input)
-		(at 50.8 62.23 180)
+		(at 50.8 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "74551804-797a-4585-a01f-6f13a86bec4e")
+		(uuid "a9554a4e-b350-4b26-9677-2375397f98de")
+	)
+	(hierarchical_label "SENS_MISO"
+		(shape output)
+		(at 50.8 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "af0fda92-39b8-4579-a7ae-4e6b5b3e929b")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -46,19 +90,8 @@
 		)
 		(uuid "b4648a07-3564-4817-9667-054e2337c7ef")
 	)
-	(hierarchical_label "BARO_~{CS}"
+	(hierarchical_label "SENS_MOSI"
 		(shape input)
-		(at 50.8 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cf6ec4a7-01bc-4776-a790-d47f149aab9c")
-	)
-	(hierarchical_label "STATE_SENSE{SPI}"
-		(shape bidirectional)
 		(at 50.8 57.15 180)
 		(effects
 			(font
@@ -66,6 +99,6 @@
 			)
 			(justify right)
 		)
-		(uuid "ea7d8f21-1178-4736-9fef-056fe04ae834")
+		(uuid "bbc59fdf-9beb-4c19-a69a-59debf9a254b")
 	)
 )

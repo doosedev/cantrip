@@ -13,27 +13,9 @@
 		(comment 4 "Apologies in advance!")
 	)
 	(lib_symbols)
-	(bus_entry
-		(at 250.19 50.8)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68dd7be6-dd28-4dc1-aa14-fe955085cdf2")
-	)
-	(bus_entry
-		(at 252.73 50.8)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e449dc30-93b8-4fc5-9dda-fd2cb157d834")
-	)
 	(wire
 		(pts
-			(xy 76.2 30.48) (xy 92.71 30.48)
+			(xy 50.8 30.48) (xy 60.96 30.48)
 		)
 		(stroke
 			(width 0)
@@ -43,7 +25,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 66.04) (xy 50.8 66.04)
+			(xy 25.4 91.44) (xy 38.1 91.44)
 		)
 		(stroke
 			(width 0)
@@ -53,7 +35,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 63.5) (xy 50.8 63.5)
+			(xy 25.4 88.9) (xy 38.1 88.9)
 		)
 		(stroke
 			(width 0)
@@ -81,19 +63,9 @@
 		)
 		(uuid "6ac33ccb-688d-4d87-adbe-25148bcf3436")
 	)
-	(bus
-		(pts
-			(xy 250.19 50.8) (xy 254 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e401808-8314-4317-aa8e-6591ba1300e4")
-	)
 	(wire
 		(pts
-			(xy 76.2 33.02) (xy 92.71 33.02)
+			(xy 50.8 33.02) (xy 60.96 33.02)
 		)
 		(stroke
 			(width 0)
@@ -103,7 +75,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 35.56) (xy 88.9 35.56)
+			(xy 50.8 35.56) (xy 60.96 35.56)
 		)
 		(stroke
 			(width 0)
@@ -113,7 +85,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 53.34) (xy 247.65 69.85)
+			(xy 25.4 99.06) (xy 38.1 99.06)
 		)
 		(stroke
 			(width 0)
@@ -123,7 +95,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 53.34) (xy 250.19 69.85)
+			(xy 25.4 101.6) (xy 38.1 101.6)
 		)
 		(stroke
 			(width 0)
@@ -133,13 +105,23 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 30.48) (xy 50.8 30.48)
+			(xy 27.94 30.48) (xy 38.1 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "baaf4290-931b-4e27-8344-67ea281e522a")
+	)
+	(wire
+		(pts
+			(xy 50.8 27.94) (xy 76.2 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf750237-0b85-448e-b9df-06bdfff4737b")
 	)
 	(wire
 		(pts
@@ -153,7 +135,17 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 27.94) (xy 50.8 27.94)
+			(xy 25.4 86.36) (xy 38.1 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e162ac74-fc2a-4f32-adbb-8fbeebe2640a")
+	)
+	(wire
+		(pts
+			(xy 27.94 27.94) (xy 38.1 27.94)
 		)
 		(stroke
 			(width 0)
@@ -161,8 +153,18 @@
 		)
 		(uuid "f088d370-2ad6-4117-9960-4131606116a7")
 	)
+	(wire
+		(pts
+			(xy 76.2 35.56) (xy 66.04 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff20f4a2-d1b8-4c9e-ba33-8c7728c96813")
+	)
 	(label "GND"
-		(at 88.9 35.56 180)
+		(at 60.96 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -181,8 +183,8 @@
 		)
 		(uuid "41543aad-4481-48e3-846c-3151847fa285")
 	)
-	(label "PWR_SENSE.SDA"
-		(at 92.71 30.48 180)
+	(label "SDA"
+		(at 60.96 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -191,13 +193,23 @@
 		)
 		(uuid "4ba7909c-c144-4a08-940a-fe61eb609269")
 	)
-	(label "PWR_SENSE.SCL"
-		(at 247.65 69.85 90)
+	(label "+BATT"
+		(at 38.1 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
+		)
+		(uuid "4c7d1239-cc1b-4684-8f02-24dcb59d3f3b")
+	)
+	(label "SCL"
+		(at 38.1 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "5972ddbc-a384-48f7-9c56-ee6d62b81ff7")
 	)
@@ -211,18 +223,18 @@
 		)
 		(uuid "5dc2f80f-fbfc-4988-b3b9-fc5d6ace8cef")
 	)
-	(label "PWR_SENSE.SDA"
-		(at 250.19 69.85 90)
+	(label "SDA"
+		(at 38.1 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "65ae4396-26c2-453c-a615-86b4f6ad97d0")
 	)
-	(label "PWR_SENSE.SCL"
-		(at 92.71 33.02 180)
+	(label "SCL"
+		(at 60.96 33.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -242,7 +254,17 @@
 		(uuid "9202cbf0-b08d-4fa4-a08e-4dbce2a56403")
 	)
 	(label "+VBUS"
-		(at 50.8 63.5 180)
+		(at 66.04 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab39fa39-4753-41c8-a407-2613d50a9673")
+	)
+	(label "+VBUS"
+		(at 38.1 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -251,8 +273,18 @@
 		)
 		(uuid "babc965e-1049-4027-8bad-1083d4622b04")
 	)
+	(label "+BATT"
+		(at 27.94 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd38b307-3625-40fc-a60f-4bc71a66ba37")
+	)
 	(label "3.3V"
-		(at 38.1 30.48 0)
+		(at 27.94 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -262,7 +294,7 @@
 		(uuid "c928c8f9-403e-4c3c-b21e-8539286f4ffa")
 	)
 	(label "GND"
-		(at 50.8 66.04 180)
+		(at 38.1 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -273,7 +305,7 @@
 	)
 	(hierarchical_label "+BATT"
 		(shape input)
-		(at 38.1 27.94 180)
+		(at 25.4 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -281,6 +313,17 @@
 			(justify right)
 		)
 		(uuid "112f3ebf-3d79-49eb-b99c-946e5aba7b13")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 25.4 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "506889f5-bb83-4b64-80ec-badfa7c19c71")
 	)
 	(hierarchical_label "+3.3V"
 		(shape output)
@@ -304,9 +347,20 @@
 		)
 		(uuid "5b38b201-01df-41ed-9fc1-24cd3e7d9af1")
 	)
+	(hierarchical_label "ARM_N"
+		(shape input)
+		(at 25.4 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "83c66efc-9558-46b3-9d80-7842a1d8d0a0")
+	)
 	(hierarchical_label "+VBUS"
 		(shape input)
-		(at 38.1 63.5 180)
+		(at 25.4 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -315,27 +369,27 @@
 		)
 		(uuid "9e55685c-cae3-43dd-a025-416e6aaeb1fa")
 	)
-	(hierarchical_label "ARM{DIFF}"
-		(shape bidirectional)
-		(at 52.07 110.49 180)
+	(hierarchical_label "SCL"
+		(shape input)
+		(at 25.4 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "a96df987-875c-431f-ac01-779bbb459eab")
+		(uuid "ab151733-6e50-49e3-bc93-bea8282f15e8")
 	)
-	(hierarchical_label "PWR_SENSE{I2C}"
-		(shape bidirectional)
-		(at 254 50.8 0)
+	(hierarchical_label "ARM_P"
+		(shape output)
+		(at 25.4 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "e317d97f-cc05-4cb0-9c45-3be3c6961605")
+		(uuid "afac2214-a29a-45d1-b80e-86dc765f28a9")
 	)
 	(hierarchical_label "+5V_1"
 		(shape output)
@@ -350,7 +404,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 38.1 66.04 180)
+		(at 25.4 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -360,8 +414,84 @@
 		(uuid "f191c584-a6b1-4fd5-9d46-1429df562d74")
 	)
 	(sheet
-		(at 50.8 25.4)
-		(size 25.4 12.7)
+		(at 76.2 25.4)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d8de70e3-51d7-47f3-b23c-827e9460b11d")
+		(property "Sheetname" "Power OR"
+			(at 76.2 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_or.kicad_sch"
+			(at 76.2 38.4814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN1" input
+			(at 76.2 27.94 180)
+			(uuid "b2be6b69-39e2-4fa1-9836-1acad5017676")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2" input
+			(at 76.2 35.56 180)
+			(uuid "ac4dbd88-ae9f-4b2f-a33f-cf687fc67f1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT" output
+			(at 88.9 27.94 0)
+			(uuid "8365274b-42c1-43d1-b103-8fd897e9446a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "cantrip"
+				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0/249a5654-6815-4a7f-ac99-7cecc6d108ac"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 25.4)
+		(size 12.7 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -375,7 +505,7 @@
 		)
 		(uuid "de7558fa-b9e0-4a41-9362-27d434d5d9aa")
 		(property "Sheetname" "Power Monitor"
-			(at 50.8 24.6884 0)
+			(at 38.1 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -386,29 +516,29 @@
 			)
 		)
 		(property "Sheetfile" "power_mon.kicad_sch"
-			(at 50.8 38.608 0)
+			(at 38.1 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 				(justify left top)
 			)
 		)
 		(property "Resistance" "2m"
-			(at 50.8 40.8174 0)
+			(at 38.1 40.132 0)
 			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.762 0.762)
 				)
 				(justify left top)
 			)
 		)
 		(pin "3.3V" input
-			(at 50.8 30.48 180)
+			(at 38.1 30.48 180)
 			(uuid "7f9d571f-fbee-465a-a079-7b870d7b8ac9")
 			(effects
 				(font
@@ -418,7 +548,7 @@
 			)
 		)
 		(pin "A0" bidirectional
-			(at 50.8 33.02 180)
+			(at 38.1 33.02 180)
 			(uuid "9c9c8e7d-839d-428c-8266-6328343d0c31")
 			(effects
 				(font
@@ -428,7 +558,7 @@
 			)
 		)
 		(pin "A1" bidirectional
-			(at 50.8 35.56 180)
+			(at 38.1 35.56 180)
 			(uuid "7deabeb7-31ba-4737-bd17-f44ff49d1302")
 			(effects
 				(font
@@ -438,7 +568,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 76.2 35.56 0)
+			(at 50.8 35.56 0)
 			(uuid "5add275d-8baa-403b-b8b4-f81b6c8b5205")
 			(effects
 				(font
@@ -448,7 +578,7 @@
 			)
 		)
 		(pin "IN" input
-			(at 50.8 27.94 180)
+			(at 38.1 27.94 180)
 			(uuid "b7842849-4c0a-448b-8913-39de678e6ec1")
 			(effects
 				(font
@@ -458,7 +588,7 @@
 			)
 		)
 		(pin "SCL" input
-			(at 76.2 33.02 0)
+			(at 50.8 33.02 0)
 			(uuid "eed0d45d-c93f-4cec-8abd-ca3b3bb915c5")
 			(effects
 				(font
@@ -468,7 +598,7 @@
 			)
 		)
 		(pin "SDA" bidirectional
-			(at 76.2 30.48 0)
+			(at 50.8 30.48 0)
 			(uuid "672fc96d-c6ec-463d-98b5-127bd5f690f9")
 			(effects
 				(font
@@ -478,7 +608,7 @@
 			)
 		)
 		(pin "OUT" output
-			(at 76.2 27.94 0)
+			(at 50.8 27.94 0)
 			(uuid "515dc257-ed8a-4a57-8d6d-ba2766b66f0f")
 			(effects
 				(font

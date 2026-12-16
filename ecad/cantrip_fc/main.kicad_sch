@@ -2362,9 +2362,20 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "RADIO_RX"
+		(shape input)
+		(at 50.8 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1fa29965-9119-4367-b3a0-8cbe40605ed9")
+	)
 	(hierarchical_label "IMU_~{CS}"
 		(shape output)
-		(at 50.8 175.26 180)
+		(at 50.8 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2373,27 +2384,71 @@
 		)
 		(uuid "1fa306cc-5789-4bae-a74b-6a8b3f468e90")
 	)
-	(hierarchical_label "RADIO{UART}"
-		(shape bidirectional)
-		(at 50.8 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "34033d2d-4111-4986-a1d7-a0613a33f20d")
-	)
-	(hierarchical_label "PYRO_CONTINUITY[1..4]"
+	(hierarchical_label "GNSS_RX"
 		(shape input)
-		(at 50.8 160.02 180)
+		(at 50.8 175.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "3d7ecd58-b556-4fd4-9785-5edfca21d20d")
+		(uuid "22d19944-a834-4b3b-82c6-2c6a5c3d66d1")
+	)
+	(hierarchical_label "PYRO4_FIRE"
+		(shape output)
+		(at 254 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23ac1157-8856-4b4d-9091-40d683da0d78")
+	)
+	(hierarchical_label "PYRO3_CONT"
+		(shape input)
+		(at 254 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "273dda11-19a5-4cf5-b135-f5b10fafc0f7")
+	)
+	(hierarchical_label "SERVO_PWM2"
+		(shape output)
+		(at 254 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2a6030f4-2a1a-4e11-a7ca-41d81b511ebb")
+	)
+	(hierarchical_label "CAMERA_RX"
+		(shape input)
+		(at 50.8 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "39e54f61-8770-4b33-bd4d-8aca4672f474")
+	)
+	(hierarchical_label "SERVO_PWM6"
+		(shape output)
+		(at 254 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d184536-305b-4e96-8f19-2d68d63fc650")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -2406,19 +2461,107 @@
 		)
 		(uuid "439744ee-c2f7-4706-815c-10646a5b6624")
 	)
-	(hierarchical_label "GNSS{UART}"
-		(shape bidirectional)
-		(at 50.8 133.35 180)
+	(hierarchical_label "PYRO1_FIRE"
+		(shape output)
+		(at 254 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4dc1cc11-ae0b-403a-95f2-a41b5e594cdd")
+	)
+	(hierarchical_label "MAG_~{CS}"
+		(shape output)
+		(at 50.8 158.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "4c0d4752-e550-4bb4-9e09-9609c74c82f5")
+		(uuid "57beaf7b-689f-4564-831d-9ad85a34b660")
 	)
-	(hierarchical_label "CAMERA{UART}"
+	(hierarchical_label "PYRO2_CONT"
+		(shape input)
+		(at 254 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a0ff197-e12f-4315-9770-a28465b633aa")
+	)
+	(hierarchical_label "SERVO_PWM1"
+		(shape output)
+		(at 254 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d5bf088-07a0-42a9-b274-a090a7eaee50")
+	)
+	(hierarchical_label "SERVO_PWM3"
+		(shape output)
+		(at 254 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6aa97086-1148-42d5-8b6d-5ff587fce38f")
+	)
+	(hierarchical_label "SERVO_PWM7"
+		(shape output)
+		(at 254 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "710f51a6-655c-4da2-a60e-85ed7eada837")
+	)
+	(hierarchical_label "PYRO3_FIRE"
+		(shape output)
+		(at 254 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "77e1acfb-0a14-487f-ad5e-6952447c83db")
+	)
+	(hierarchical_label "PYRO2_FIRE"
+		(shape output)
+		(at 254 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8935098e-ece4-45ea-8976-13d4704aabe8")
+	)
+	(hierarchical_label "USB_DM"
 		(shape bidirectional)
+		(at 50.8 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93882e33-67c1-4b7c-98f6-b4be7ce6d380")
+	)
+	(hierarchical_label "SENS_MOSI"
+		(shape output)
 		(at 50.8 146.05 180)
 		(effects
 			(font
@@ -2426,44 +2569,88 @@
 			)
 			(justify right)
 		)
-		(uuid "5388a60f-169d-4a93-b804-a299eb980583")
+		(uuid "9e51da8f-3b35-4342-baad-264be9c89d21")
 	)
-	(hierarchical_label "SERVO_PWM[1..8]"
+	(hierarchical_label "PYRO4_CONT"
+		(shape input)
+		(at 254 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4e0cfe0-4b6c-47a9-93ad-8f26f4b462da")
+	)
+	(hierarchical_label "GNSS_TX"
 		(shape output)
-		(at 50.8 152.4 180)
+		(at 50.8 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "57bc7f59-ffa1-4af7-a0ff-40322dbd404d")
+		(uuid "ac733650-4c3c-44c2-84a1-d2648f85df61")
 	)
-	(hierarchical_label "USB{USB}"
+	(hierarchical_label "SENS_MISO"
+		(shape input)
+		(at 50.8 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aec10a68-026e-424c-89de-014601256c9d")
+	)
+	(hierarchical_label "PWR_SDA"
 		(shape bidirectional)
-		(at 50.8 128.27 180)
+		(at 50.8 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "8c424b17-2cd8-4bc7-b7de-18b112769554")
+		(uuid "aec6eb4d-7189-4071-b15c-f6253b5b7ef9")
 	)
-	(hierarchical_label "PYRO_FIRE[1..4]"
-		(shape output)
-		(at 50.8 157.48 180)
+	(hierarchical_label "PWR_SCL"
+		(shape input)
+		(at 50.8 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "be459419-2876-4d69-ad2c-7b61a0a113ac")
+		(uuid "af8253cd-3efe-4cc1-934e-acb7d5b2a5e2")
+	)
+	(hierarchical_label "CAMERA_TX"
+		(shape output)
+		(at 50.8 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b07791fe-62ad-42e3-aa05-b77cfa38f84a")
+	)
+	(hierarchical_label "PYRO1_CONT"
+		(shape input)
+		(at 254 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b1bca386-d532-4d66-b338-9c6f1c682cce")
 	)
 	(hierarchical_label "BARO_~{CS}"
 		(shape output)
-		(at 50.8 177.8 180)
+		(at 50.8 161.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2472,7 +2659,29 @@
 		)
 		(uuid "c8bbe2d6-4617-4306-a5a1-418006579f55")
 	)
-	(hierarchical_label "PWR_SENSE{I2C}"
+	(hierarchical_label "SERVO_PWM5"
+		(shape output)
+		(at 254 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cead3650-f3e8-41d0-a782-d7cde21554fe")
+	)
+	(hierarchical_label "RADIO_TX"
+		(shape output)
+		(at 50.8 179.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d6947155-b7df-4018-ae5a-006c44ce5b1b")
+	)
+	(hierarchical_label "USB_DP"
 		(shape bidirectional)
 		(at 50.8 165.1 180)
 		(effects
@@ -2481,7 +2690,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ceb181e2-adcd-463f-b35e-0412a022345b")
+		(uuid "e3a6fdb6-0bcf-42be-a387-7bf6dc79eff6")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -2494,16 +2703,38 @@
 		)
 		(uuid "ea934424-d38c-4905-934e-54290c633f64")
 	)
-	(hierarchical_label "STATE_SENSE{SPI}"
-		(shape bidirectional)
-		(at 50.8 170.18 180)
+	(hierarchical_label "SERVO_PWM8"
+		(shape output)
+		(at 254 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f4c8d146-3468-41cb-bf21-4fc44ab281a1")
+	)
+	(hierarchical_label "SERVO_PWM4"
+		(shape output)
+		(at 254 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5300fba-8d32-4ba0-ac12-86ec6b88ad86")
+	)
+	(hierarchical_label "SENS_SCK"
+		(shape output)
+		(at 50.8 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "fe79aa7f-6176-41d9-b60a-858831188197")
+		(uuid "f7674ae7-6175-4734-aced-1fc9012c0925")
 	)
 	(symbol
 		(lib_id "MCU_ST_STM32F4:STM32F412VGHx")

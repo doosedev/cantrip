@@ -13,6 +13,7 @@ This README will cover architectural and design decisions made in the developmen
 | [conn.kicad_sch](conn.kicad_sch) | Connectors Schematic Sheet (all input/output) |
 | [power.kicad_sch](power.kicad_sch) | Power Schematic Sheet (regulators, monitors, and switches) |
 | [power_mon.kicad_sch](power_mon.kicad_sch) | Power Monitor Sub-sheet |
+| [power_or.kicad_sch](power_or.kicad_sch) | Diode Power OR Sub-sheet |
 | [main.kicad_sch](main.kicad_sch) | Main Compute Schematic Sheet (`STM32F412VGHx` microcontroller) |
 | [sensors.kicad_sch](sensors.kicad_sch) | Sensors Schematic Sheet (IMU & barometer) |
 | [pyros.kicad_sch](pyros.kicad_sch) | Pyro Circuits Schematic Sheet (channels & continuity) |

@@ -464,7 +464,7 @@
         "uuid": "2ad250b1-9ba2-46ee-a3f0-9369067dfad0"
       }
     ],
-    "used_designators": "#PWR1-13,C1,J1-17,P1-2,R1-3,U1-2",
+    "used_designators": "#PWR1-13,C1-2,D1-3,J1-17,P1-2,R1-4,U1-3",
     "variants": []
   },
   "sheets": [
@@ -499,6 +499,10 @@
     [
       "de7558fa-b9e0-4a41-9362-27d434d5d9aa",
       "Power Monitor"
+    ],
+    [
+      "d8de70e3-51d7-47f3-b23c-827e9460b11d",
+      "Power OR"
     ]
   ],
   "text_variables": {},

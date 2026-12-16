@@ -13,49 +13,115 @@
 		(comment 4 "Apologies in advance!")
 	)
 	(lib_symbols)
-	(hierarchical_label "PYRO_3{DIFF}"
-		(shape bidirectional)
-		(at 76.2 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "12a0caa6-5fa9-47c3-b1c0-c6dc437b426b")
-	)
-	(hierarchical_label "PYRO_4{DIFF}"
-		(shape bidirectional)
-		(at 76.2 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8fb58008-df51-4c3c-93cb-461ad2deeb07")
-	)
-	(hierarchical_label "PYRO_CONTINUITY[1..4]"
-		(shape output)
-		(at 76.2 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a11490c3-5517-49c2-8d16-5353f3e77f76")
-	)
-	(hierarchical_label "PYRO_FIRE[1..4]"
+	(hierarchical_label "PYRO3_FIRE"
 		(shape input)
-		(at 76.2 63.5 180)
+		(at 76.2 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "bd59a7a8-18d3-4baf-a41b-2f6213f5a9a0")
+		(uuid "0ecb9512-7c1a-4fc0-96f6-a420af5dea7e")
+	)
+	(hierarchical_label "PYRO1_CONT"
+		(shape output)
+		(at 76.2 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "19d47937-a2d5-4415-bf8d-8e8136c93db6")
+	)
+	(hierarchical_label "PYRO_4_P"
+		(shape output)
+		(at 76.2 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1bdc6085-02b2-4722-9e56-390389a00469")
+	)
+	(hierarchical_label "PYRO3_CONT"
+		(shape output)
+		(at 76.2 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "31dfcca3-7de7-46c4-9a13-595e6d2a6494")
+	)
+	(hierarchical_label "PYRO_2_P"
+		(shape output)
+		(at 76.2 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "485d9fb8-78e4-4ac2-9977-fe30abb44761")
+	)
+	(hierarchical_label "PYRO_1_N"
+		(shape input)
+		(at 76.2 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "60f9da49-d89a-4c21-b240-72dfc0c8a8a4")
+	)
+	(hierarchical_label "PYRO2_CONT"
+		(shape output)
+		(at 76.2 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6d935e42-229e-47e7-89e2-3ddc4b2d9771")
+	)
+	(hierarchical_label "PYRO1_FIRE"
+		(shape input)
+		(at 76.2 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "96667671-c7db-4f6d-816a-c46227414177")
+	)
+	(hierarchical_label "PYRO_2_N"
+		(shape input)
+		(at 76.2 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a886b330-e73d-42e4-8af0-7645becf9131")
+	)
+	(hierarchical_label "PYRO_4_N"
+		(shape input)
+		(at 76.2 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac036942-1bf6-4c5e-b83f-bf3834cbdbca")
 	)
 	(hierarchical_label "+PYRO"
 		(shape input)
@@ -68,27 +134,60 @@
 		)
 		(uuid "c1eae1fe-d7f4-4d3e-aec5-7d832d6a9a81")
 	)
-	(hierarchical_label "PYRO_2{DIFF}"
-		(shape bidirectional)
-		(at 76.2 99.06 180)
+	(hierarchical_label "PYRO_3_P"
+		(shape output)
+		(at 76.2 139.7 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "da358056-7c28-41b1-91ec-7a97bf250ea9")
+		(uuid "cee2aef6-0842-47d8-ae6b-8dfaebb7ecbe")
 	)
-	(hierarchical_label "PYRO_1{DIFF}"
-		(shape bidirectional)
-		(at 76.2 92.71 180)
+	(hierarchical_label "PYRO2_FIRE"
+		(shape input)
+		(at 76.2 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f40536fa-9bbd-47e2-ad0f-01b81116a01d")
+		(uuid "d6be08df-d5fe-4e5a-ac8d-2080728bac08")
+	)
+	(hierarchical_label "PYRO4_CONT"
+		(shape output)
+		(at 76.2 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e018208f-bfb4-43ff-80a7-b4bf5c58e5ce")
+	)
+	(hierarchical_label "PYRO4_FIRE"
+		(shape input)
+		(at 76.2 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e4b3067a-46d2-4819-8e3a-5ea2038d342f")
+	)
+	(hierarchical_label "PYRO_1_P"
+		(shape output)
+		(at 76.2 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e9a4603d-096d-43ec-8fcf-b1a42d9cda44")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -100,5 +199,16 @@
 			(justify right)
 		)
 		(uuid "fb6e441e-8710-4813-93ce-76606ae3b77c")
+	)
+	(hierarchical_label "PYRO_3_N"
+		(shape input)
+		(at 76.2 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb7f93d7-bc72-486b-a42e-9c738c21787e")
 	)
 )

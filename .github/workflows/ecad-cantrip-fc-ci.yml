@@ -6,7 +6,7 @@ on:
     paths:
       - "ecad/cantrip_fc/**"
       - "scripts/ci/**"
-      - ".github/workflows/cantrip-fc-ci.yml"
+      - ".github/workflows/ecad-cantrip-fc-ci.yml"
   workflow_dispatch:
 
 permissions:
@@ -35,3 +35,22 @@ jobs:
 
       - name: Verify all non-ignored files are listed in README.md
         run: python ecad/cantrip_fc/scripts/ci/check_readme.py
+
+  kicad-check:
+    name: KiCad ERC and DRC
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      # No local kicad-cli on the runner, so the Makefile runs the KiCad 10 Docker image.
+      - name: Run ERC and DRC
+        run: make ecad-kicad-check
+
+      - name: Print reports
+        if: failure()
+        run: cat ecad/cantrip_fc/build/*.rpt

@@ -1801,6 +1801,351 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Protection:SP0503BAHT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SP0503BAHT"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?143*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27) (xy -0.762 1.27) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy -0.635 0) (xy 0 1.27) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SP0503BAHT_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 66.04 147.32)
@@ -1831,250 +2176,6 @@
 	(no_connect
 		(at 63.5 160.02)
 		(uuid "b150be9f-906e-4c4f-8dfc-e73a6674a9e7")
-	)
-	(bus_entry
-		(at 215.9 128.27)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01422e44-7fc9-4885-90bf-b0f82bbeeb9d")
-	)
-	(bus_entry
-		(at 215.9 93.98)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04d1618b-12b5-4ce3-8b79-40d5123d3cbe")
-	)
-	(bus_entry
-		(at 215.9 110.49)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08fb8572-63b8-4c23-9138-395a83a48e01")
-	)
-	(bus_entry
-		(at 215.9 91.44)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f28a439-9e3a-42a5-8100-27ca012a5995")
-	)
-	(bus_entry
-		(at 215.9 104.14)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10274d84-1b2a-48ac-8a48-db8aa581bb2a")
-	)
-	(bus_entry
-		(at 215.9 87.63)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10573d85-e343-4742-bbce-451b25808e7a")
-	)
-	(bus_entry
-		(at 215.9 64.77)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12eb016d-6445-441a-a0d5-dee71fbb3aca")
-	)
-	(bus_entry
-		(at 215.9 77.47)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a95cddb-4b05-4fbe-89da-ff9e04676274")
-	)
-	(bus_entry
-		(at 215.9 106.68)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e1ad52e-6c28-457f-b761-db30983bdd32")
-	)
-	(bus_entry
-		(at 215.9 135.89)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "375ea39c-b801-423c-a0ab-c31a8dbf1157")
-	)
-	(bus_entry
-		(at 215.9 57.15)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "375f319a-e53a-490b-a9a0-8ec1b4537d38")
-	)
-	(bus_entry
-		(at 215.9 71.12)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38d353db-a3ba-4288-8270-9ffe6ee48bd4")
-	)
-	(bus_entry
-		(at 215.9 67.31)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39effd6c-6e8e-4228-907d-ac17ff7ffea0")
-	)
-	(bus_entry
-		(at 215.9 113.03)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46d450ef-8697-424f-b77f-ff0c5bc074f9")
-	)
-	(bus_entry
-		(at 215.9 97.79)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47ccfcce-3362-4b0c-bc06-4fed59985fa0")
-	)
-	(bus_entry
-		(at 215.9 80.01)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51e5cc5a-2c9d-4987-a2e7-c4f42d221dac")
-	)
-	(bus_entry
-		(at 215.9 123.19)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5deb075a-0bd0-4bc5-b9b5-d3006dbf685f")
-	)
-	(bus_entry
-		(at 215.9 125.73)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "705dd509-6309-4a7d-b071-0b09077ab1ea")
-	)
-	(bus_entry
-		(at 215.9 120.65)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "894c7fca-668f-4cf2-8f7e-0639ab0f9367")
-	)
-	(bus_entry
-		(at 215.9 118.11)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9de31e5c-e78e-4420-b67f-a5ac9fbae1d2")
-	)
-	(bus_entry
-		(at 215.9 73.66)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7f4d6e9-395c-41e6-ba82-ec1698b933cf")
-	)
-	(bus_entry
-		(at 215.9 100.33)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "adf8cd15-bd7a-4b6f-bdd9-d015a25eb972")
-	)
-	(bus_entry
-		(at 215.9 85.09)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b40d0168-09d1-40ee-b77b-956cdf6543b8")
-	)
-	(bus_entry
-		(at 215.9 130.81)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c29d6d4a-2a42-49a6-94a6-426e2e590a4d")
-	)
-	(bus_entry
-		(at 215.9 133.35)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c635b2bf-235a-4b46-9aa7-652296c7acc4")
-	)
-	(bus_entry
-		(at 215.9 59.69)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5c49cef-10a9-44e3-913e-493d129bdd32")
-	)
-	(bus
-		(pts
-			(xy 218.44 106.68) (xy 218.44 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00b9d0eb-0e8a-41d9-a41b-5bea87909bda")
 	)
 	(wire
 		(pts
@@ -2156,16 +2257,6 @@
 		)
 		(uuid "1e802756-75e2-4a82-8298-cd1bf7993aef")
 	)
-	(bus
-		(pts
-			(xy 218.44 73.66) (xy 218.44 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fe20ea2-fe6f-4465-bec7-2f31b1c1f0f6")
-	)
 	(wire
 		(pts
 			(xy 43.18 87.63) (xy 57.15 87.63)
@@ -2215,26 +2306,6 @@
 			(type default)
 		)
 		(uuid "3565f36b-0f51-412a-b800-e82044737f0d")
-	)
-	(bus
-		(pts
-			(xy 218.44 87.63) (xy 218.44 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3658b5a7-a195-424c-bf5b-35accdffd3c6")
-	)
-	(bus
-		(pts
-			(xy 218.44 80.01) (xy 218.44 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "369a1126-8df2-4a37-a7a9-1a55ed39442f")
 	)
 	(wire
 		(pts
@@ -2356,16 +2427,6 @@
 		)
 		(uuid "506cb0dc-ca4a-4016-9f13-859f5aaa4d3e")
 	)
-	(bus
-		(pts
-			(xy 218.44 120.65) (xy 218.44 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "538e2846-0046-4e1e-9877-8535347b46d8")
-	)
 	(wire
 		(pts
 			(xy 81.28 62.23) (xy 95.25 62.23)
@@ -2465,26 +2526,6 @@
 			(type default)
 		)
 		(uuid "6aeddea4-8ade-46ae-9e0f-afca3b1426c6")
-	)
-	(bus
-		(pts
-			(xy 218.44 76.2) (xy 228.6 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dae7476-565b-4d3f-9652-08752709085c")
-	)
-	(bus
-		(pts
-			(xy 218.44 138.43) (xy 228.6 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e79b253-ecde-4757-b6c2-bb15f7747fb4")
 	)
 	(wire
 		(pts
@@ -2646,16 +2687,6 @@
 		)
 		(uuid "916aca20-34ae-4bf2-bdca-a1403159fc25")
 	)
-	(bus
-		(pts
-			(xy 218.44 69.85) (xy 228.6 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94a1ee92-1544-4c51-aee0-1f843574f148")
-	)
 	(wire
 		(pts
 			(xy 203.2 80.01) (xy 215.9 80.01)
@@ -2675,26 +2706,6 @@
 			(type default)
 		)
 		(uuid "972ec1d5-ed19-4dd1-a62a-6f9c2814d7b3")
-	)
-	(bus
-		(pts
-			(xy 218.44 113.03) (xy 218.44 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97984fd6-fe32-4a41-b7a9-ed88a91ff486")
-	)
-	(bus
-		(pts
-			(xy 218.44 96.52) (xy 228.6 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97c2be6d-887a-4a52-8d4a-45fc60adde15")
 	)
 	(wire
 		(pts
@@ -2725,16 +2736,6 @@
 			(type default)
 		)
 		(uuid "9ca56280-2ed6-455d-916b-e7febe43d169")
-	)
-	(bus
-		(pts
-			(xy 218.44 59.69) (xy 218.44 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2248e4a-fd0e-48de-88a0-e5c0e59b6960")
 	)
 	(wire
 		(pts
@@ -2785,16 +2786,6 @@
 			(type default)
 		)
 		(uuid "a8e0d08d-6fc0-4f0a-81cc-af0872b127bf")
-	)
-	(bus
-		(pts
-			(xy 218.44 90.17) (xy 228.6 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9258968-984c-4195-94c2-0ab03ee20d1f")
 	)
 	(wire
 		(pts
@@ -2906,15 +2897,15 @@
 		)
 		(uuid "ba3a1ac7-07b6-45b0-8326-fda62d8c0188")
 	)
-	(bus
+	(wire
 		(pts
-			(xy 218.44 62.23) (xy 228.6 62.23)
+			(xy 76.2 177.8) (xy 76.2 187.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c3278c11-1fe2-4624-b5a8-9977b63368fb")
+		(uuid "c31e4223-8a0c-48fa-9850-e1f62ded7447")
 	)
 	(wire
 		(pts
@@ -2925,36 +2916,6 @@
 			(type default)
 		)
 		(uuid "c4af27f7-c4a9-46e7-a309-778b7afa2395")
-	)
-	(bus
-		(pts
-			(xy 218.44 82.55) (xy 228.6 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c658989e-62d9-4298-aa26-7475ffc82166")
-	)
-	(bus
-		(pts
-			(xy 218.44 67.31) (xy 218.44 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c70f6955-c5d5-4970-b091-a5295263b6b8")
-	)
-	(bus
-		(pts
-			(xy 218.44 100.33) (xy 218.44 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7bd510a-e3cc-4a08-a775-e8eb3c9ae941")
 	)
 	(wire
 		(pts
@@ -3016,16 +2977,6 @@
 		)
 		(uuid "d612f32f-8252-46a3-8469-01d56369448f")
 	)
-	(bus
-		(pts
-			(xy 218.44 109.22) (xy 228.6 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6801e9a-5da2-4382-95a6-ea8484fe85b6")
-	)
 	(wire
 		(pts
 			(xy 203.2 85.09) (xy 215.9 85.09)
@@ -3046,16 +2997,6 @@
 		)
 		(uuid "dcb0bce0-a982-4859-92df-fbeb71434fae")
 	)
-	(bus
-		(pts
-			(xy 218.44 115.57) (xy 228.6 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd84851b-d975-401e-87d2-6aca42bf5a65")
-	)
 	(wire
 		(pts
 			(xy 203.2 130.81) (xy 215.9 130.81)
@@ -3075,16 +3016,6 @@
 			(type default)
 		)
 		(uuid "e15e5614-be0a-44e5-b0bc-698c138f0f60")
-	)
-	(bus
-		(pts
-			(xy 218.44 102.87) (xy 228.6 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4727568-2e9a-4f60-8f71-5db4e28b0aa1")
 	)
 	(wire
 		(pts
@@ -3138,6 +3069,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 167.64) (xy 76.2 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb13f94e-084a-4232-a44c-e2b725f5d19d")
+	)
+	(wire
+		(pts
 			(xy 157.48 111.76) (xy 171.45 111.76)
 		)
 		(stroke
@@ -3145,6 +3086,26 @@
 			(type default)
 		)
 		(uuid "ec45c0a4-8652-44f1-961e-cf8bd7b2f199")
+	)
+	(wire
+		(pts
+			(xy 73.66 167.64) (xy 73.66 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed1ae1bc-cca5-426a-b84d-529a86a485aa")
+	)
+	(wire
+		(pts
+			(xy 78.74 157.48) (xy 78.74 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eefc00fa-ce71-48a4-a607-d54755fe494f")
 	)
 	(wire
 		(pts
@@ -3206,16 +3167,6 @@
 		)
 		(uuid "faa152bc-821a-4451-9111-bbd84dc83492")
 	)
-	(bus
-		(pts
-			(xy 218.44 93.98) (xy 218.44 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fec816dc-7bd5-4046-8b69-ae34053c3331")
-	)
 	(wire
 		(pts
 			(xy 81.28 90.17) (xy 95.25 90.17)
@@ -3226,7 +3177,7 @@
 		)
 		(uuid "ff732d6c-363d-40b5-87c8-8d6e1b79c6ef")
 	)
-	(label "PYRO_3.N"
+	(label "PYRO_3_N"
 		(at 203.2 106.68 0)
 		(effects
 			(font
@@ -3246,7 +3197,7 @@
 		)
 		(uuid "06d25cef-b3bc-4172-83f5-61bbd168625d")
 	)
-	(label "PYRO_4.N"
+	(label "PYRO_4_N"
 		(at 203.2 113.03 0)
 		(effects
 			(font
@@ -3256,7 +3207,7 @@
 		)
 		(uuid "08f85ab4-bf48-421d-8045-e7e99cad53f7")
 	)
-	(label "USB.DM"
+	(label "USB_DM"
 		(at 76.2 142.24 180)
 		(effects
 			(font
@@ -3266,7 +3217,7 @@
 		)
 		(uuid "0ade697c-c53a-4661-9b79-6b17a9546bfb")
 	)
-	(label "CAMERA.TX"
+	(label "CAMERA_TX"
 		(at 203.2 77.47 0)
 		(effects
 			(font
@@ -3316,7 +3267,7 @@
 		)
 		(uuid "0f02a0a0-e145-4984-bc99-f16bd0347358")
 	)
-	(label "PYRO_1.P"
+	(label "PYRO_1_P"
 		(at 57.15 87.63 180)
 		(effects
 			(font
@@ -3336,7 +3287,7 @@
 		)
 		(uuid "16425d11-1805-4a89-be85-585a71ae6f5a")
 	)
-	(label "CAMERA.TX"
+	(label "CAMERA_TX"
 		(at 95.25 87.63 180)
 		(effects
 			(font
@@ -3356,7 +3307,7 @@
 		)
 		(uuid "19accdba-9a89-410e-a45a-4b7c77c80cf9")
 	)
-	(label "USB.DP"
+	(label "USB_DP"
 		(at 203.2 57.15 0)
 		(effects
 			(font
@@ -3366,7 +3317,7 @@
 		)
 		(uuid "1a6d0abf-f23a-439f-853c-5a8b4bd95550")
 	)
-	(label "PYRO_3.P"
+	(label "PYRO_3_P"
 		(at 57.15 113.03 180)
 		(effects
 			(font
@@ -3376,7 +3327,7 @@
 		)
 		(uuid "1eca3021-533b-4aed-b039-a4f17911b506")
 	)
-	(label "PYRO_3.P"
+	(label "PYRO_3_P"
 		(at 203.2 104.14 0)
 		(effects
 			(font
@@ -3386,7 +3337,7 @@
 		)
 		(uuid "231c2f22-23d5-4523-998e-42d1b5d955e9")
 	)
-	(label "PYRO_4.N"
+	(label "PYRO_4_N"
 		(at 57.15 118.11 180)
 		(effects
 			(font
@@ -3446,7 +3397,7 @@
 		)
 		(uuid "37cdaf44-793e-4eae-bbcb-0411f642d4d9")
 	)
-	(label "PYRO_4.P"
+	(label "PYRO_4_P"
 		(at 57.15 115.57 180)
 		(effects
 			(font
@@ -3476,7 +3427,7 @@
 		)
 		(uuid "4157980b-ba2b-46ea-ae49-320e4dbb7d8d")
 	)
-	(label "GNSS.RX"
+	(label "GNSS_RX"
 		(at 95.25 39.37 180)
 		(effects
 			(font
@@ -3496,7 +3447,7 @@
 		)
 		(uuid "49a39fdb-ff35-4248-a6bf-b49e33cdb43c")
 	)
-	(label "RADIO.RX"
+	(label "RADIO_RX"
 		(at 95.25 64.77 180)
 		(effects
 			(font
@@ -3526,7 +3477,7 @@
 		)
 		(uuid "506d7dd5-8163-4e72-a600-125009c0b81e")
 	)
-	(label "USB.DP"
+	(label "USB_DP"
 		(at 76.2 147.32 180)
 		(effects
 			(font
@@ -3536,7 +3487,7 @@
 		)
 		(uuid "53362882-4891-4cba-91be-3c0d34475e5a")
 	)
-	(label "GNSS.TX"
+	(label "GNSS_TX"
 		(at 95.25 36.83 180)
 		(effects
 			(font
@@ -3566,6 +3517,16 @@
 		)
 		(uuid "5f60b65b-1bd6-49e1-a761-f8f160f4f27e")
 	)
+	(label "USB_DM"
+		(at 76.2 157.48 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "66a83ab6-c6dc-4011-a354-94ab5c3dc33d")
+	)
 	(label "GND"
 		(at 57.15 39.37 180)
 		(effects
@@ -3586,7 +3547,7 @@
 		)
 		(uuid "6a04d383-ca7c-47fc-8428-0bb79611d106")
 	)
-	(label "PYRO_2.P"
+	(label "PYRO_2_P"
 		(at 57.15 90.17 180)
 		(effects
 			(font
@@ -3626,7 +3587,17 @@
 		)
 		(uuid "7bee59be-b137-421b-90c7-1f5632e35c82")
 	)
-	(label "CAMERA.RX"
+	(label "USB_DP"
+		(at 78.74 157.48 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c653868-1d00-43c6-8c10-9b1105e4dfeb")
+	)
+	(label "CAMERA_RX"
 		(at 203.2 80.01 0)
 		(effects
 			(font
@@ -3646,7 +3617,7 @@
 		)
 		(uuid "7cae2515-77c2-400a-8750-777218d63e98")
 	)
-	(label "ARM.P"
+	(label "ARM_P"
 		(at 57.15 62.23 180)
 		(effects
 			(font
@@ -3666,7 +3637,7 @@
 		)
 		(uuid "7ef11c52-ce57-4a48-8b5b-269918573e54")
 	)
-	(label "CAMERA.RX"
+	(label "CAMERA_RX"
 		(at 95.25 90.17 180)
 		(effects
 			(font
@@ -3686,7 +3657,7 @@
 		)
 		(uuid "8263808a-f3d7-45a2-8db9-825340d86298")
 	)
-	(label "PYRO_2.N"
+	(label "PYRO_2_N"
 		(at 57.15 92.71 180)
 		(effects
 			(font
@@ -3695,6 +3666,16 @@
 			(justify right bottom)
 		)
 		(uuid "82fac73a-06bf-4140-8dc9-31503762cbd0")
+	)
+	(label "+VBUS"
+		(at 73.66 157.48 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "839e92ce-de41-49d0-998a-d5109a8b7186")
 	)
 	(label "GND"
 		(at 95.25 41.91 180)
@@ -3706,7 +3687,7 @@
 		)
 		(uuid "84e4e7ff-2f0c-4e61-8b50-fb1959bcd5ef")
 	)
-	(label "ARM.N"
+	(label "ARM_N"
 		(at 203.2 87.63 0)
 		(effects
 			(font
@@ -3726,7 +3707,7 @@
 		)
 		(uuid "8ca0086c-e404-48d3-be19-2f7b7743cfe9")
 	)
-	(label "RADIO.TX"
+	(label "RADIO_TX"
 		(at 203.2 71.12 0)
 		(effects
 			(font
@@ -3736,7 +3717,7 @@
 		)
 		(uuid "8cb2967d-9a2b-4139-91bc-ffecc587c762")
 	)
-	(label "PYRO_4.P"
+	(label "PYRO_4_P"
 		(at 203.2 110.49 0)
 		(effects
 			(font
@@ -3756,7 +3737,7 @@
 		)
 		(uuid "8ed74421-5d27-4964-b393-5e5e738c71ea")
 	)
-	(label "PYRO_3.N"
+	(label "PYRO_3_N"
 		(at 57.15 110.49 180)
 		(effects
 			(font
@@ -3766,7 +3747,7 @@
 		)
 		(uuid "93c3e968-b1c7-4463-8619-352ad877dd16")
 	)
-	(label "RADIO.TX"
+	(label "RADIO_TX"
 		(at 95.25 62.23 180)
 		(effects
 			(font
@@ -3796,7 +3777,7 @@
 		)
 		(uuid "9b854424-8c17-4baf-a8c1-c27d4e33efdd")
 	)
-	(label "RADIO.RX"
+	(label "RADIO_RX"
 		(at 203.2 73.66 0)
 		(effects
 			(font
@@ -3816,7 +3797,7 @@
 		)
 		(uuid "a210f294-20e8-4716-93ee-f8651c99b107")
 	)
-	(label "ARM.N"
+	(label "ARM_N"
 		(at 57.15 64.77 180)
 		(effects
 			(font
@@ -3846,7 +3827,7 @@
 		)
 		(uuid "a770a939-ea19-426e-a9fa-30a9721a8af4")
 	)
-	(label "USB.DM"
+	(label "USB_DM"
 		(at 203.2 59.69 0)
 		(effects
 			(font
@@ -3876,7 +3857,7 @@
 		)
 		(uuid "b33c6af5-7ee2-47b9-a33e-25b97b088fa4")
 	)
-	(label "PYRO_2.P"
+	(label "PYRO_2_P"
 		(at 203.2 97.79 0)
 		(effects
 			(font
@@ -3886,7 +3867,17 @@
 		)
 		(uuid "badfa649-f4f1-46c5-a741-31c9c148b677")
 	)
-	(label "PYRO_1.N"
+	(label "GND"
+		(at 76.2 187.96 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c09745fb-4df6-4d96-b34e-e7abae2690ae")
+	)
+	(label "PYRO_1_N"
 		(at 57.15 85.09 180)
 		(effects
 			(font
@@ -3906,7 +3897,7 @@
 		)
 		(uuid "ca430d1d-f5bd-4529-9d66-f531a594ab3f")
 	)
-	(label "ARM.P"
+	(label "ARM_P"
 		(at 203.2 85.09 0)
 		(effects
 			(font
@@ -3916,7 +3907,7 @@
 		)
 		(uuid "cdd8ba9a-28e2-4a06-bae8-cc9cb2416560")
 	)
-	(label "PYRO_1.P"
+	(label "PYRO_1_P"
 		(at 203.2 91.44 0)
 		(effects
 			(font
@@ -3926,7 +3917,7 @@
 		)
 		(uuid "ce879e55-80d5-4155-9708-4d1d52537eae")
 	)
-	(label "PYRO_1.N"
+	(label "PYRO_1_N"
 		(at 203.2 93.98 0)
 		(effects
 			(font
@@ -3936,7 +3927,7 @@
 		)
 		(uuid "d0bbb675-3a1d-4936-a4b0-70d5bbac6c2b")
 	)
-	(label "+3.3V"
+	(label "+3_3V"
 		(at 203.2 48.26 0)
 		(effects
 			(font
@@ -3956,7 +3947,7 @@
 		)
 		(uuid "d26e41e6-d8c3-433f-a701-9c94a384cfe8")
 	)
-	(label "PYRO_2.N"
+	(label "PYRO_2_N"
 		(at 203.2 100.33 0)
 		(effects
 			(font
@@ -3996,7 +3987,7 @@
 		)
 		(uuid "e414c3f5-9dca-4c5a-95be-24d133424a2d")
 	)
-	(label "GNSS.RX"
+	(label "GNSS_RX"
 		(at 203.2 67.31 0)
 		(effects
 			(font
@@ -4016,7 +4007,7 @@
 		)
 		(uuid "e690a4f5-f69e-4e1c-af70-bd913d72974d")
 	)
-	(label "GNSS.TX"
+	(label "GNSS_TX"
 		(at 203.2 64.77 0)
 		(effects
 			(font
@@ -4076,16 +4067,38 @@
 		)
 		(uuid "fe609ecc-c67e-4e00-8333-8c2702e8b473")
 	)
-	(hierarchical_label "PYRO_3{DIFF}"
-		(shape bidirectional)
-		(at 228.6 109.22 0)
+	(hierarchical_label "SERVO_PWM6"
+		(shape input)
+		(at 215.9 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "11e1db90-c8ae-4dde-a8df-4d3655b4a995")
+		(uuid "0152b604-7fef-4ef0-aa90-c4db40e8deb6")
+	)
+	(hierarchical_label "CAMERA_TX"
+		(shape input)
+		(at 215.9 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e2b6091-cc06-4e4b-880a-65e1ca84dc50")
+	)
+	(hierarchical_label "ARM_P"
+		(shape input)
+		(at 215.9 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "24f36bcf-2110-4a91-95a7-13a0d6f7538f")
 	)
 	(hierarchical_label "+3.3V"
 		(shape input)
@@ -4098,16 +4111,16 @@
 		)
 		(uuid "2d683dcb-b1b9-48d9-8a78-f2cb0f0f26af")
 	)
-	(hierarchical_label "ARM{DIFF}"
-		(shape bidirectional)
-		(at 228.6 90.17 0)
+	(hierarchical_label "SERVO_PWM8"
+		(shape input)
+		(at 215.9 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "33c3e78c-8dd0-4a25-8ae9-1d5737e19135")
+		(uuid "341dd786-4dc5-48ee-bd95-be744558d9cd")
 	)
 	(hierarchical_label "GND"
 		(shape output)
@@ -4120,71 +4133,192 @@
 		)
 		(uuid "36f387dd-c101-454a-a8f5-68b63b0e9bd0")
 	)
-	(hierarchical_label "USB{USB}"
-		(shape bidirectional)
-		(at 228.6 62.23 0)
+	(hierarchical_label "RADIO_RX"
+		(shape output)
+		(at 215.9 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "5ad0d454-01f4-483c-8231-78813586275c")
+		(uuid "3781edc8-8d75-46ce-939a-f652f54edd2b")
 	)
-	(hierarchical_label "SERVO_PWM[1..8]"
+	(hierarchical_label "GNSS_RX"
+		(shape output)
+		(at 215.9 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41bf3290-aaad-4c84-88f6-a2cd9d5d7a23")
+	)
+	(hierarchical_label "PYRO_4_N"
+		(shape output)
+		(at 215.9 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4528e108-a1aa-40c4-93cc-01d0672f57f0")
+	)
+	(hierarchical_label "PYRO_2_N"
+		(shape output)
+		(at 215.9 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "636bd7b8-3592-46a5-9929-d8c5cd8de502")
+	)
+	(hierarchical_label "PYRO_1_P"
 		(shape input)
-		(at 228.6 138.43 0)
+		(at 215.9 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "5f4ee51e-af91-49f4-9d58-22e1816159f8")
+		(uuid "75443319-6889-404d-bc4e-71e8bbbd5ac8")
 	)
-	(hierarchical_label "PYRO_4{DIFF}"
-		(shape bidirectional)
-		(at 228.6 115.57 0)
+	(hierarchical_label "PYRO_3_P"
+		(shape input)
+		(at 215.9 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "923a53d6-c3ac-49b9-8ffb-c4b03dbdbadf")
+		(uuid "82ff397c-49ae-4dd9-a866-75fc016348d0")
 	)
-	(hierarchical_label "GNSS{UART}"
-		(shape bidirectional)
-		(at 228.6 69.85 0)
+	(hierarchical_label "SERVO_PWM5"
+		(shape input)
+		(at 215.9 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "b0ad328b-0ff1-4005-b352-c23d18d3e74e")
+		(uuid "846e7081-f4c9-453d-bc0f-f3bd2a5d0dd6")
 	)
-	(hierarchical_label "RADIO{UART}"
+	(hierarchical_label "USB_DM"
 		(shape bidirectional)
-		(at 228.6 76.2 0)
+		(at 215.9 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "c09df911-eee9-4e82-b83c-4da7aad1c992")
+		(uuid "8d26a124-74cb-4b7d-9987-cb25f3b8ef46")
 	)
-	(hierarchical_label "CAMERA{UART}"
-		(shape bidirectional)
-		(at 228.6 82.55 0)
+	(hierarchical_label "RADIO_TX"
+		(shape input)
+		(at 215.9 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "d822dce0-39a2-45f9-9b7d-058961b10a39")
+		(uuid "97c1893a-9f59-4e24-a4a1-9c8870955190")
+	)
+	(hierarchical_label "PYRO_3_N"
+		(shape output)
+		(at 215.9 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ea13f14-8252-4cf3-815e-d5347cc87bf2")
+	)
+	(hierarchical_label "PYRO_2_P"
+		(shape input)
+		(at 215.9 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9f3e73a1-c6a3-4f4a-8822-5747d43e5b35")
+	)
+	(hierarchical_label "SERVO_PWM1"
+		(shape input)
+		(at 215.9 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a0280d50-da3d-45ee-b866-1267e257d75a")
+	)
+	(hierarchical_label "PYRO_1_N"
+		(shape output)
+		(at 215.9 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a3a366c9-3d9f-4edd-b29e-9c3605b534a4")
+	)
+	(hierarchical_label "SERVO_PWM3"
+		(shape input)
+		(at 215.9 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd501631-366f-471d-b31b-cbb99f1480b6")
+	)
+	(hierarchical_label "GNSS_TX"
+		(shape input)
+		(at 215.9 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8cb0ff6-637f-4ac9-a588-99cfe0d928fa")
+	)
+	(hierarchical_label "PYRO_4_P"
+		(shape input)
+		(at 215.9 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca07800b-5d09-4d95-acc3-d249a0163205")
+	)
+	(hierarchical_label "SERVO_PWM2"
+		(shape input)
+		(at 215.9 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4ebd9b7-7b70-4be6-a8db-41d018473055")
 	)
 	(hierarchical_label "+5V_2"
 		(shape input)
@@ -4208,6 +4342,17 @@
 		)
 		(uuid "e6d48870-878e-4d0e-bc49-bce574ffe714")
 	)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 215.9 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e92cad66-b774-4661-acd4-744146f4beb2")
+	)
 	(hierarchical_label "+VBUS"
 		(shape output)
 		(at 215.9 40.64 0)
@@ -4219,16 +4364,16 @@
 		)
 		(uuid "e92f8d7d-e039-4556-ae24-d98a69839f7e")
 	)
-	(hierarchical_label "PYRO_2{DIFF}"
-		(shape bidirectional)
-		(at 228.6 102.87 0)
+	(hierarchical_label "ARM_N"
+		(shape output)
+		(at 215.9 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "e9cce852-56e3-4be3-86dc-a3956fe36839")
+		(uuid "ea012bb3-480e-40c2-b010-92b55c26804e")
 	)
 	(hierarchical_label "+5V_1"
 		(shape input)
@@ -4241,16 +4386,38 @@
 		)
 		(uuid "f6929f63-180b-4949-b4f5-3b53b60b1dfa")
 	)
-	(hierarchical_label "PYRO_1{DIFF}"
-		(shape bidirectional)
-		(at 228.6 96.52 0)
+	(hierarchical_label "SERVO_PWM4"
+		(shape input)
+		(at 215.9 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f90789b7-0b09-41f8-a32b-b6d86ae2703a")
+		(uuid "f6ca5e20-64ac-4359-b03f-3e1fe89cfc2f")
+	)
+	(hierarchical_label "CAMERA_RX"
+		(shape output)
+		(at 215.9 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7c093bf-d2eb-4b4c-9a62-b1039ac1d14b")
+	)
+	(hierarchical_label "SERVO_PWM7"
+		(shape input)
+		(at 215.9 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb583fb7-d4a6-4d3a-81dd-d586c276a997")
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x04")
@@ -4444,7 +4611,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "5_1k"
 			(at 81.28 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4608,7 +4775,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "USB_C_Receptacle_USB2_0_16P"
 			(at 48.26 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4733,7 +4900,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "5_1k"
 			(at 81.28 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5125,6 +5292,95 @@
 			(project "cantrip"
 				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0/03f3af41-7b1a-4b9c-a574-1a44e927ee28"
 					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0503BAHT")
+		(at 76.2 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5af89718-fffc-4ec1-ac8b-d1795e87e97b")
+		(property "Reference" "D3"
+			(at 82.55 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SP0503BAHT"
+			(at 82.55 173.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+			(at 81.915 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+			(at 79.375 169.545 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 3 Channels, SOT-143 package"
+			(at 76.2 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d9c6c76a-7ed9-4386-b9db-24618892cacd")
+		)
+		(pin "3"
+			(uuid "5fb46e45-96b2-414d-97a4-6f80101b647f")
+		)
+		(pin "1"
+			(uuid "e34fb064-1481-4667-a997-01ff874de588")
+		)
+		(pin "4"
+			(uuid "de8585fe-7c58-4e96-9987-ee6a37901e3e")
+		)
+		(instances
+			(project "cantrip"
+				(path "/2ad250b1-9ba2-46ee-a3f0-9369067dfad0/03f3af41-7b1a-4b9c-a574-1a44e927ee28"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5663,7 +5919,7 @@
 				)
 			)
 		)
-		(property "Value" "ARM.EXT"
+		(property "Value" "ARM_EXT"
 			(at 38.1 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)

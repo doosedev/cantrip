@@ -35,4 +35,4 @@ jobs:
           python-version: "3.12"
 
       - name: Run unit tests
-        run: make test
+        run: make ci-test
